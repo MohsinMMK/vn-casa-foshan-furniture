@@ -1,0 +1,22 @@
+{
+  "project_name": "VN CASA Foshan Furniture Website Redesign",
+  "version": "1.0.0",
+  "model_profile": "quality",
+  "auto_commit": true,
+  "auto_test": false,
+  "workflow": {
+    "discuss_before_plan": true,
+    "verify_after_execute": true,
+    "code_review": true
+  },
+  "tech_stack": {
+    "framework": "Next.js 15 App Router",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS v4",
+    "ui_library": "shadcn/ui",
+    "animation": "Framer Motion",
+    "cms": "Sanity",
+    "deployment": "Vercel",
+    "ai_agent": "Custom conversational agent"
+  }
+}

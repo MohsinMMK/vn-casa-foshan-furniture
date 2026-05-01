@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "taskRunner": {
+    "taskAreas": [
+      {
+        "name": "website",
+        "path": "taskplane-tasks",
+        "prefix": "VN",
+        "context": "taskplane-tasks/CONTEXT.md"
+      }
+    ],
+    "referenceDocs": [
+      "DESIGN.md",
+      ".planning/PROJECT.md",
+      ".planning/REQUIREMENTS.md",
+      ".planning/ROADMAP.md"
+    ],
+    "standards": [
+      "DESIGN.md"
+    ],
+    "testing": {
+      "commands": [
+        "npm run lint",
+        "npm run build"
+      ]
+    },
+    "selfDocTargets": [
+      ".planning/STATE.md"
+    ],
+    "protectedDocs": [
+      ".planning/PROJECT.md",
+      ".planning/REQUIREMENTS.md",
+      ".planning/ROADMAP.md"
+    ],
+    "neverLoad": []
+  }
+}

@@ -1,0 +1,26 @@
+workspace:
+  name: "VN CASA Furniture"
+  root: "D:/VN Global Furniture"
+  task_areas:
+    - name: website
+      path: taskplane-tasks
+      prefix: VN
+      context: taskplane-tasks/CONTEXT.md
+  reference_docs:
+    - DESIGN.md
+    - .planning/PROJECT.md
+    - .planning/REQUIREMENTS.md
+    - .planning/ROADMAP.md
+  standards:
+    - DESIGN.md
+  testing:
+    commands:
+      - cd web && npm run lint
+      - cd web && npm run build
+  self_doc_targets:
+    - .planning/STATE.md
+  protected_docs:
+    - .planning/PROJECT.md
+    - .planning/REQUIREMENTS.md
+    - .planning/ROADMAP.md
+  never_load: []
