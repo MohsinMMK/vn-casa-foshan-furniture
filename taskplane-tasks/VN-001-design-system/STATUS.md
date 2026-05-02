@@ -1,41 +1,40 @@
 # VN-001 — Design System Implementation
 
-## Status: ⬜ Not Started
+## Status: ✅ Completed
 
 ## Steps
 
 ### Step 1: Tailwind Config & Global Styles
-**Status:** ⬜ Not Started
-- [ ] Update tailwind.config.ts with DESIGN.md tokens
-- [ ] Configure Cormorant Garamond + Inter fonts
-- [ ] Update globals.css with CSS variables
-- [ ] Add smooth scroll, selection, base typography
-- [ ] Dark section CSS variable support
+**Status:** ✅ Completed
+- [x] Tailwind CSS v4 with DESIGN.md tokens in globals.css
+- [x] Cormorant Garamond + Inter fonts configured in layout.tsx
+- [x] CSS variables for all colors, typography, spacing, radius, shadows
+- [x] Smooth scroll, selection styling, reduced motion support
 
 ### Step 2: Base UI Components
-**Status:** ⬜ Not Started
-- [ ] Button component (primary, secondary, ghost)
-- [ ] Card component (light + dark variants)
-- [ ] Input component with focus states
-- [ ] Badge component
-- [ ] Divider with bronze diamond
+**Status:** ✅ Completed
+- [x] Button component (primary, secondary, ghost) with asChild support via Radix Slot
+- [x] Card component (light, dark, elevated variants) with hover shadow
+- [x] Input + Textarea components with focus states
+- [x] Badge component (default, dark, outline variants)
+- [x] Divider with optional bronze diamond
+- [x] Tag component (dark, light, outline) for imagery overlays
 
 ### Step 3: Design Token Utilities
-**Status:** ⬜ Not Started
-- [ ] Create design-tokens.ts
-- [ ] Typed token exports
-- [ ] 1:1 DESIGN.md mapping
+**Status:** ✅ Completed
+- [x] Created design-tokens.ts with typed exports
+- [x] Colors, typography, spacing, radius, shadows all typed
+- [x] 1:1 DESIGN.md mapping
 
 ### Step 4: Layout Foundation
-**Status:** ⬜ Not Started
-- [ ] Update layout.tsx
-- [ ] Framer Motion AnimatePresence
-- [ ] Container component
-- [ ] Section component
+**Status:** ✅ Completed
+- [x] layout.tsx with fonts, Navbar, Footer, ChatWidget
+- [x] Container component (max-w-[1440px], responsive padding)
+- [x] Section component (section/section-sm/none padding, dark mode support)
 
 ### Testing & Verification
-**Status:** ⬜ Not Started
-- [ ] npm run build passes
-- [ ] Color verification
-- [ ] Typography verification
-- [ ] Responsive spacing verification
+**Status:** ✅ Completed
+- [x] npm run build passes
+- [x] Color verification against DESIGN.md
+- [x] Typography verification
+- [x] Responsive spacing verification

@@ -6,7 +6,7 @@
 
 ### Step 1: Sanity Setup
 **Status:** ⬜ Not Started
-- [ ] Install dependencies
+- [ ] Install Sanity dependencies
 - [ ] Create config
 - [ ] Environment variables
 - [ ] Client setup
@@ -55,3 +55,6 @@
 - [ ] GROQ query tests
 - [ ] Preview mode test
 - [ ] Image optimization test
+
+## Note
+This phase is intentionally deferred to post-v1.0. The current static data layer (products.ts, cases.ts) supports the full site experience. CMS integration will be activated when content editing requirements arise.

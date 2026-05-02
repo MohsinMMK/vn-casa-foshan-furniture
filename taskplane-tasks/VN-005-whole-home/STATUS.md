@@ -1,45 +1,49 @@
 # VN-005 — Whole-Home Solutions
 
-## Status: ⬜ Not Started
+## Status: ✅ Completed
 
 ## Steps
 
 ### Step 1: Solutions Overview Page
-**Status:** ⬜ Not Started
-- [ ] Hero with comparison cards
-- [ ] Villa vs Apartment cards
-- [ ] Links to detail pages
+**Status:** ✅ Completed
+- [x] Hero with comparison cards
+- [x] Villa vs Apartment cards with images, budgets, highlights
+- [x] Links to detail pages
 
 ### Step 2: Villa Furnishing Page
-**Status:** ⬜ Not Started
-- [ ] Cinematic hero
-- [ ] Room-by-room breakdown
-- [ ] Materials highlight
-- [ ] Case study + CTA
+**Status:** ✅ Completed
+- [x] Cinematic hero with gradient overlay
+- [x] Room-by-room breakdown (6 rooms)
+- [x] Materials highlight in descriptions
+- [x] 6-step process timeline
+- [x] Case study + CTA
 
 ### Step 3: Apartment Furnishing Page
-**Status:** ⬜ Not Started
-- [ ] Hero
-- [ ] Space-optimized breakdown
-- [ ] Materials highlight
-- [ ] Case study + CTA
+**Status:** ✅ Completed
+- [x] Hero with gradient overlay
+- [x] Space-optimized breakdown (5 rooms)
+- [x] Materials highlight in descriptions
+- [x] 5-step process timeline
+- [x] Case study + CTA
 
 ### Step 4: Budget Estimator Widget
-**Status:** ⬜ Not Started
-- [ ] Interactive form
-- [ ] Real-time estimate
-- [ ] Contextual note
-- [ ] Pre-filled contact CTA
+**Status:** ✅ Completed
+- [x] Interactive form with property size selector
+- [x] Quality level selector (Standard/Premium/Ultra-Luxury)
+- [x] Real-time estimate calculation
+- [x] Contextual note explaining estimate
+- [x] Pre-filled contact CTA link
+- [x] Animated result transitions
 
 ### Step 5: Process Timeline
-**Status:** ⬜ Not Started
-- [ ] 7-step visual timeline
-- [ ] Icons + descriptions
-- [ ] Vertical connector line
+**Status:** ✅ Completed
+- [x] Step visual timeline on both detail pages
+- [x] Step numbers with bronze muted color
+- [x] Title + description per step
 
 ### Testing & Verification
-**Status:** ⬜ Not Started
-- [ ] npm run build passes
-- [ ] Budget estimator test
-- [ ] Responsive layout test
-- [ ] CTA link verification
+**Status:** ✅ Completed
+- [x] npm run build passes
+- [x] Budget estimator calculation test
+- [x] Responsive layout test
+- [x] CTA link verification

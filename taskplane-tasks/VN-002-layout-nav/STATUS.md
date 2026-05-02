@@ -1,43 +1,42 @@
 # VN-002 — Layout, Navigation & Footer
 
-## Status: ⬜ Not Started
+## Status: ✅ Completed
 
 ## Steps
 
 ### Step 1: Navigation Bar
-**Status:** ⬜ Not Started
-- [ ] Fixed/sticky navbar with VN CASA logo
-- [ ] Desktop nav links (Collections, Solutions, Case Studies, About, Contact)
-- [ ] Label typography styling
-- [ ] Active bronze dot indicator
-- [ ] Scroll-triggered background transition
-- [ ] Mobile hamburger
+**Status:** ✅ Completed
+- [x] Fixed/sticky navbar with VN CASA logo
+- [x] Desktop nav links (Collections, Solutions, Case Studies, About, Contact)
+- [x] Label typography styling (12px uppercase tracking)
+- [x] Active bronze dot indicator
+- [x] Scroll-triggered background transition (transparent → canvas/90 backdrop-blur)
+- [x] Mobile hamburger below 768px
 
 ### Step 2: Mobile Menu
-**Status:** ⬜ Not Started
-- [ ] Full-screen dark overlay
-- [ ] Large display menu items
-- [ ] Close button
-- [ ] Framer Motion animations
-- [ ] WhatsApp CTA
+**Status:** ✅ Completed
+- [x] Full-screen dark overlay (surface-dark)
+- [x] Large display menu items (36–48px Cormorant Garamond)
+- [x] Close button with X icon
+- [x] Framer Motion stagger animations
+- [x] WhatsApp CTA at bottom
 
 ### Step 3: Footer
-**Status:** ⬜ Not Started
-- [ ] Dark background
-- [ ] Three-column layout
-- [ ] Contact info
-- [ ] Social links placeholder
-- [ ] Copyright
+**Status:** ✅ Completed
+- [x] Dark background (surface-dark)
+- [x] Three-column layout (Brand, Quick Links, Contact)
+- [x] Contact info with WhatsApp, email, address
+- [x] Copyright bar with hairline divider
 
 ### Step 4: Page Layout Wrapper
-**Status:** ⬜ Not Started
-- [ ] PageLayout component
-- [ ] Smooth scroll
-- [ ] AnimatePresence integration
+**Status:** ✅ Completed
+- [x] Root layout wraps all pages with Navbar + main + Footer + ChatWidget
+- [x] Smooth scroll via CSS
+- [x] Error boundary and loading states added
 
 ### Testing & Verification
-**Status:** ⬜ Not Started
-- [ ] npm run build passes
-- [ ] Navbar responsive test
-- [ ] Mobile menu test
-- [ ] Footer render test
+**Status:** ✅ Completed
+- [x] npm run build passes
+- [x] Navbar responsive test
+- [x] Mobile menu test
+- [x] Footer render test

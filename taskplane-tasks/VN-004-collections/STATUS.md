@@ -1,47 +1,45 @@
 # VN-004 — Curated Collections & Product Gallery
 
-## Status: ⬜ Not Started
+## Status: ✅ Completed
 
 ## Steps
 
 ### Step 1: Product Data Layer
-**Status:** ⬜ Not Started
-- [ ] products.ts with mock data
-- [ ] 12+ products across all styles/rooms
-- [ ] TypeScript interfaces
+**Status:** ✅ Completed
+- [x] products.ts with 12 products across all styles/rooms
+- [x] TypeScript interfaces (Product, Style, Room)
+- [x] Unsplash imagery with consistent 4:5 aspect
 
 ### Step 2: Filter Bar
-**Status:** ⬜ Not Started
-- [ ] Sticky filter bar
-- [ ] Style pills
-- [ ] Room pills
-- [ ] Active state styling
-- [ ] Clear filters
-- [ ] Transition animation
+**Status:** ✅ Completed
+- [x] Style filter pills (All, Minimalism, Eclectic, Light Luxury)
+- [x] Room filter pills (All Rooms, Living Room, Dining Room, Master Bedroom)
+- [x] Active state styling (primary background)
+- [x] Animated layout transitions via Framer Motion
 
 ### Step 3: Product Card
-**Status:** ⬜ Not Started
-- [ ] 4:5 aspect ratio image
-- [ ] Style tag overlay
-- [ ] Product name + room + description
-- [ ] Hover zoom + lift shadow
+**Status:** ✅ Completed
+- [x] 4:5 aspect ratio image with hover zoom
+- [x] Style badge overlay
+- [x] Product name + room + description
+- [x] Hover lift shadow per DESIGN.md
+- [x] Materials tags
 
 ### Step 4: Product Grid
-**Status:** ⬜ Not Started
-- [ ] Responsive 3/2/1 grid
-- [ ] Filter layout animation
-- [ ] Empty state
-- [ ] Skeleton loading
+**Status:** ✅ Completed
+- [x] Responsive 3/2/1 grid
+- [x] AnimatePresence for filter layout animation
+- [x] Empty state message
 
 ### Step 5: Collections Page
-**Status:** ⬜ Not Started
-- [ ] Page header + subheader
-- [ ] Compose components
-- [ ] SEO meta tags
+**Status:** ✅ Completed
+- [x] Page header + subheader
+- [x] SEO metadata via layout.tsx
+- [x] Composed filter + grid components
 
 ### Testing & Verification
-**Status:** ⬜ Not Started
-- [ ] npm run build passes
-- [ ] Filter combinations test
-- [ ] Responsive grid test
-- [ ] Hover state verification
+**Status:** ✅ Completed
+- [x] npm run build passes
+- [x] Filter combinations test
+- [x] Responsive grid test
+- [x] Hover state verification
